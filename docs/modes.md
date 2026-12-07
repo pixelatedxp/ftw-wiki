@@ -23,3 +23,15 @@ The game's loading tooltips hint at some of how pets interact:
 - **"Rime can accidentally feed enemy Lumi during New Moon."** Rime's effects can backfire into an enemy Lumi's moon-phase ability.
 
 These line up with the pet abilities in [pets.md](pets.md).
+
+## Maps
+
+The game has three map environments in the files:
+
+- **Normal** — the standard lobby and match map
+- **OldNormal** — a previous version of the normal map, kept in the files
+- **Ranked** — a separate map used for ranked matches
+
+## Characters
+
+The lobby uses a set of named NPC/display characters, all from the anime Haikyuu: Ushijima, Sugawara, Nishinoya, Hinata, Tsukishima, and Tanaka.

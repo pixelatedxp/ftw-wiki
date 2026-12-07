@@ -11,6 +11,7 @@ Everything here was pulled from the game's own client-side config, read-only. No
 - [Modes](docs/modes.md) — 2/4/6 player matches and unreleased modes
 - [Ranked](docs/ranked.md) — rank thresholds, how much rating you win or lose, placements
 - [Daily quests & AFK](docs/quests.md) — all daily quests and the AFK reward table
+- [Free rewards](docs/free-rewards.md) — login streak, playtime, and group rewards (free chairs)
 - [Cosmetics](docs/cosmetics.md) — chairs, skins, and titles
 - [Categories](docs/categories.md) — how the game picks words, and the 5 difficulty tiers
 - [Season](docs/season.md) — the season reward track and what a reset does
