@@ -54,3 +54,13 @@ There are developer products (direct Robux purchases) for boosts, revives, strea
 ## A note on the build
 
 The game's config is marked `DataVersion = "TEST_13"` and `TEST_MODE = "NORMAL"`, which suggests this data came from a test or beta build of the game. Some numbers may differ from the live version.
+
+## Icons
+
+Currency and items:
+
+<img src="images/currency/cash.png" width="56" title="Cash"> <img src="images/currency/coin.png" width="56" title="Coin"> <img src="images/currency/specialkey.png" width="56" title="Special Key"> <img src="images/currency/potion.png" width="56" title="Potion"> <img src="images/currency/chair.png" width="56" title="Chair"> <img src="images/currency/vip.png" width="56" title="VIP"> <img src="images/currency/pet.png" width="56" title="Pet"> <img src="images/currency/frozentime.png" width="56" title="Frozen Time">
+
+Stats and UI:
+
+<img src="images/stats/wins.png" width="56" title="Wins"> <img src="images/stats/streak.png" width="56" title="Streak"> <img src="images/stats/stats.png" width="56" title="Stats"> <img src="images/stats/tasks.png" width="56" title="Tasks"> <img src="images/stats/time.png" width="56" title="Time"> <img src="images/stats/head.png" width="56" title="Head"> <img src="images/stats/flag.png" width="56" title="Flag"> <img src="images/stats/settings.png" width="56" title="Settings">

@@ -6,15 +6,15 @@ How the ranked system works, taken from the game's `rankedConstants` and `rankDa
 
 Rating decides your rank. The brackets are:
 
-| Rank | Rating range |
-|------|--------------|
-| Unranked | no games played |
-| Bronze | 0 to 1300 |
-| Silver | 1300 to 1500 |
-| Gold | 1500 to 1700 |
-| Diamond | 1700 to 1850 |
-| Platinum | 1850 to 2000 |
-| Pro | 2000 and up |
+| Badge | Rank | Rating range |
+|-------|------|--------------|
+| <img src="images/ranks/unranked.png" width="40"> | Unranked | no games played |
+| <img src="images/ranks/bronze.png" width="40"> | Bronze | 0 to 1300 |
+| <img src="images/ranks/silver.png" width="40"> | Silver | 1300 to 1500 |
+| <img src="images/ranks/gold.png" width="40"> | Gold | 1500 to 1700 |
+| <img src="images/ranks/diamond.png" width="40"> | Diamond | 1700 to 1850 |
+| <img src="images/ranks/platinum.png" width="40"> | Platinum | 1850 to 2000 |
+| <img src="images/ranks/pro.png" width="40"> | Pro | 2000 and up |
 
 Pro has no upper limit, which is why it has no progress bar. Once you are at 2000 or above, you are Pro no matter how high you climb.
 

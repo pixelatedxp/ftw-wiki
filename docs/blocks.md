@@ -8,6 +8,8 @@ The drop rates below are the exact numbers from the game files.
 
 ## Starter Block
 
+<img src="images/blocks/starter.png" width="120">
+
 - Cost per open: 150 Cash
 - Unlock cost: 100
 - Block rarity: Common
@@ -22,6 +24,8 @@ The drop rates below are the exact numbers from the game files.
 | Frosty | 0.5% |
 
 ## Rare Block
+
+<img src="images/blocks/rare.png" width="120">
 
 - Cost per open: 250 Cash
 - Unlock cost: 4000
@@ -38,6 +42,8 @@ The drop rates below are the exact numbers from the game files.
 
 ## Summer Block
 
+<img src="images/blocks/summer.png" width="120">
+
 - Cost per open: 250 Cash
 - Unlock cost: 8000
 - Block rarity: Legendary
@@ -53,6 +59,8 @@ The drop rates below are the exact numbers from the game files.
 
 ## Furry Block
 
+<img src="images/blocks/furry.png" width="120">
+
 - Cost per open: 250 Cash
 - Unlock cost: 8000
 - Block rarity: Legendary
@@ -67,6 +75,8 @@ The drop rates below are the exact numbers from the game files.
 | Easter Fairy | 0.5% |
 
 ## Secret Block
+
+<img src="images/blocks/secret.png" width="120">
 
 - Cost per open: 1 Special Key
 - Unlock cost: 100
