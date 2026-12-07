@@ -10,42 +10,42 @@ Direct price is the number the game stores for buying a pet directly. These look
 
 | Image | Pet | Rarity | Direct price | Ability | From block |
 |-------|-----|--------|--------------|---------|------------|
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=82469462967470&width=60&height=60&format=png" width="48"> | Extraterrestrial (Alien) | Legendary | 7 | Extend | Secret (13%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=70954821585769&width=60&height=60&format=png" width="48"> | Axolotl Queen | Rare | 700 | Regenerate | Starter (13%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=94225260568567&width=60&height=60&format=png" width="48"> | Beach | Rare | 285 | Lifeguard / Streak | Not in a block |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=97580717741833&width=60&height=60&format=png" width="48"> | Bumblebee | Rare | 8500 | Sting / Swarm | Starter (1%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=121868650261876&width=60&height=60&format=png" width="48"> | Azure Flame Kitune (BlueCat) | Mythic | 170 | Extra Life | Not in a block |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=96057784946718&width=60&height=60&format=png" width="48"> | Bomb | Mythic | 42500 | Match / Explosion | Summer (0.5%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=87652358943425&width=60&height=60&format=png" width="48"> | Pile Of Dictionaries (Books) | Common | 266 | Hint | Starter (31%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=113092843362849&width=60&height=60&format=png" width="48"> | Bunny | Rare | 699 | Open Egg / Egg Reward | Rare (31%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=80474704054688&width=60&height=60&format=png" width="48"> | Knitten (CatEmoji) | Rare | 685 | Mute | Furry (31%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=129559022948849&width=60&height=60&format=png" width="48"> | Chip | Epic | 1635 | Chip / Time Cut | Furry (13%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=74464731170659&width=60&height=60&format=png" width="48"> | Clock | Rare | 685 | Clockwork | Summer (31%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=71175295905301&width=60&height=60&format=png" width="48"> | Easter Fairy | Legendary | 42500 | Easter Hunt / Reward | Furry (0.5%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=87439936619757&width=60&height=60&format=png" width="48"> | Eraser | Common | 170 | Save (erase a strike) | Starter (50%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=114915969963106&width=60&height=60&format=png" width="48"> | Fireworks | Mythic | 21250 | Spark / Force Prefix | Summer (1%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=111527321927719&width=60&height=60&format=png" width="48"> | Frosty | Epic | 17000 | Frosty | Starter (0.5%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=80474704054688&width=60&height=60&format=png" width="48"> | Glacielle | Epic | 21 | Blizzard / Ice / Thaw | Secret (4%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=94225260568567&width=60&height=60&format=png" width="48"> | Glitch | Legendary | 85 | Glitch | Secret (1%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=95843171265007&width=60&height=60&format=png" width="48"> | Goobat | Rare | 1889 | Slime | Starter (4.5%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=95169327189070&width=60&height=60&format=png" width="48"> | Heart Dragon | Epic | 4799 | Shield (Love) | Rare (4.5%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=102079004265881&width=60&height=60&format=png" width="48"> | Hydra | Epic | 1599 | Duplicate | Rare (13%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=90522996846143&width=60&height=60&format=png" width="48"> | Demon Imp | Epic | 2 | Wither | Secret (51%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=131725693935004&width=60&height=60&format=png" width="48"> | Lily | Legendary | 49999 | Grow Leaf / Bloom | Rare (0.5%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=115411645878494&width=60&height=60&format=png" width="48"> | Lumi | Legendary | 21250 | Moon Phases / Recover HP | Furry (1%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=80654917210040&width=60&height=60&format=png" width="48"> | NeonCat | Rare | 1889 | Charge / Skip | Not in a block |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=70380217066624&width=60&height=60&format=png" width="48"> | Moneybags (Rich) | Legendary | 19 | Greed (+10% cash) | Not in a block |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=117519104104634&width=60&height=60&format=png" width="48"> | Rime | Epic | 4722 | Shadow / Pressure | Furry (4.5%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=91774232781121&width=60&height=60&format=png" width="48"> | RoboKid | Rare | 1889 | Charge / Skip | Not in a block |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=107931926539430&width=60&height=60&format=png" width="48"> | Robot | Epic | 3 | Processing (+2s) | Secret (31%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=139154206168501&width=60&height=60&format=png" width="48"> | Sand Castle | Legendary | 4722 | Fortify / Sand Defense | Summer (4.5%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=110456096154626&width=60&height=60&format=png" width="48"> | Scoob | Rare | 425 | Rescue (recover 4th strike) | Furry (50%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=107492569424835&width=60&height=60&format=png" width="48"> | Seagull | Epic | 1635 | Seagull / Foul Play | Summer (13%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=139616706249560&width=60&height=60&format=png" width="48"> | Shark | Rare | 399 | Blood Frenzy | Rare (50%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=91473182942235&width=60&height=60&format=png" width="48"> | Sherbet | Rare | 1889 | Charge / Skip | Not in a block |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=110462999209272&width=60&height=60&format=png" width="48"> | Soccer Ball | Rare | 425 | Score | Summer (50%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=75151205109746&width=60&height=60&format=png" width="48"> | IX (Void) | Legendary | 20999 | Void (negate ability) | Rare (1%) |
-| <img src="https://www.roblox.com/asset-thumbnail/image?assetId=118869064320553&width=60&height=60&format=png" width="48"> | Volcat | Rare | 1889 | Charge / Skip | Not in a block |
+| <img src="images/alien.png" width="48"> | Extraterrestrial (Alien) | Legendary | 7 | Extend | Secret (13%) |
+| <img src="images/axolotl.png" width="48"> | Axolotl Queen | Rare | 700 | Regenerate | Starter (13%) |
+| <img src="images/beach.png" width="48"> | Beach | Rare | 285 | Lifeguard / Streak | Not in a block |
+| <img src="images/bee.png" width="48"> | Bumblebee | Rare | 8500 | Sting / Swarm | Starter (1%) |
+| <img src="images/bluecat.png" width="48"> | Azure Flame Kitune (BlueCat) | Mythic | 170 | Extra Life | Not in a block |
+| <img src="images/bomb.png" width="48"> | Bomb | Mythic | 42500 | Match / Explosion | Summer (0.5%) |
+| <img src="images/books.png" width="48"> | Pile Of Dictionaries (Books) | Common | 266 | Hint | Starter (31%) |
+| <img src="images/bunny.png" width="48"> | Bunny | Rare | 699 | Open Egg / Egg Reward | Rare (31%) |
+| <img src="images/catemoji.png" width="48"> | Knitten (CatEmoji) | Rare | 685 | Mute | Furry (31%) |
+| <img src="images/chip.png" width="48"> | Chip | Epic | 1635 | Chip / Time Cut | Furry (13%) |
+| <img src="images/clock.png" width="48"> | Clock | Rare | 685 | Clockwork | Summer (31%) |
+| <img src="images/easterfairy.png" width="48"> | Easter Fairy | Legendary | 42500 | Easter Hunt / Reward | Furry (0.5%) |
+| <img src="images/eraser.png" width="48"> | Eraser | Common | 170 | Save (erase a strike) | Starter (50%) |
+| <img src="images/fireworks.png" width="48"> | Fireworks | Mythic | 21250 | Spark / Force Prefix | Summer (1%) |
+| <img src="images/frosty.png" width="48"> | Frosty | Epic | 17000 | Frosty | Starter (0.5%) |
+| <img src="images/glacielle.png" width="48"> | Glacielle | Epic | 21 | Blizzard / Ice / Thaw | Secret (4%) |
+| <img src="images/glitch.png" width="48"> | Glitch | Legendary | 85 | Glitch | Secret (1%) |
+| <img src="images/goobat.png" width="48"> | Goobat | Rare | 1889 | Slime | Starter (4.5%) |
+| <img src="images/heartdragon.png" width="48"> | Heart Dragon | Epic | 4799 | Shield (Love) | Rare (4.5%) |
+| <img src="images/hydra.png" width="48"> | Hydra | Epic | 1599 | Duplicate | Rare (13%) |
+| <img src="images/imp.png" width="48"> | Demon Imp | Epic | 2 | Wither | Secret (51%) |
+| <img src="images/lily.png" width="48"> | Lily | Legendary | 49999 | Grow Leaf / Bloom | Rare (0.5%) |
+| <img src="images/lumi.png" width="48"> | Lumi | Legendary | 21250 | Moon Phases / Recover HP | Furry (1%) |
+| <img src="images/neoncat.png" width="48"> | NeonCat | Rare | 1889 | Charge / Skip | Not in a block |
+| <img src="images/rich.png" width="48"> | Moneybags (Rich) | Legendary | 19 | Greed (+10% cash) | Not in a block |
+| <img src="images/rime.png" width="48"> | Rime | Epic | 4722 | Shadow / Pressure | Furry (4.5%) |
+| <img src="images/robokid.png" width="48"> | RoboKid | Rare | 1889 | Charge / Skip | Not in a block |
+| <img src="images/robot.png" width="48"> | Robot | Epic | 3 | Processing (+2s) | Secret (31%) |
+| <img src="images/sandcastle.png" width="48"> | Sand Castle | Legendary | 4722 | Fortify / Sand Defense | Summer (4.5%) |
+| <img src="images/scoob.png" width="48"> | Scoob | Rare | 425 | Rescue (recover 4th strike) | Furry (50%) |
+| <img src="images/seagull.png" width="48"> | Seagull | Epic | 1635 | Seagull / Foul Play | Summer (13%) |
+| <img src="images/shark.png" width="48"> | Shark | Rare | 399 | Blood Frenzy | Rare (50%) |
+| <img src="images/sherbet.png" width="48"> | Sherbet | Rare | 1889 | Charge / Skip | Not in a block |
+| <img src="images/soccerball.png" width="48"> | Soccer Ball | Rare | 425 | Score | Summer (50%) |
+| <img src="images/void.png" width="48"> | IX (Void) | Legendary | 20999 | Void (negate ability) | Rare (1%) |
+| <img src="images/volcat.png" width="48"> | Volcat | Rare | 1889 | Charge / Skip | Not in a block |
 
 ## Abilities explained
 
@@ -106,39 +106,39 @@ Alien 82469462967470, Axolotl 70954821585769, Beach 94225260568567, Bee 97580717
 
 These load from Roblox's thumbnail service. If an image does not show, the asset ID above still points to it. GitHub sometimes blocks these, in which case open the asset ID link directly on roblox.com.
 
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=82469462967470&width=100&height=100&format=png" width="80" title="Extraterrestrial"> Extraterrestrial  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=70954821585769&width=100&height=100&format=png" width="80" title="Axolotl Queen"> Axolotl Queen  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=94225260568567&width=100&height=100&format=png" width="80" title="Beach"> Beach  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=97580717741833&width=100&height=100&format=png" width="80" title="Bumblebee"> Bumblebee  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=121868650261876&width=100&height=100&format=png" width="80" title="Azure Flame Kitune"> Azure Flame Kitune  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=96057784946718&width=100&height=100&format=png" width="80" title="Bomb"> Bomb  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=87652358943425&width=100&height=100&format=png" width="80" title="Pile Of Dictionaries"> Pile Of Dictionaries  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=113092843362849&width=100&height=100&format=png" width="80" title="Bunny"> Bunny  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=80474704054688&width=100&height=100&format=png" width="80" title="Knitten"> Knitten  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=129559022948849&width=100&height=100&format=png" width="80" title="Chip"> Chip  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=74464731170659&width=100&height=100&format=png" width="80" title="Clock"> Clock  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=71175295905301&width=100&height=100&format=png" width="80" title="Easter Fairy"> Easter Fairy  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=87439936619757&width=100&height=100&format=png" width="80" title="Save"> Save  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=114915969963106&width=100&height=100&format=png" width="80" title="Fireworks"> Fireworks  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=111527321927719&width=100&height=100&format=png" width="80" title="Frosty"> Frosty  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=80474704054688&width=100&height=100&format=png" width="80" title="Glacielle"> Glacielle  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=94225260568567&width=100&height=100&format=png" width="80" title="Glitch"> Glitch  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=95843171265007&width=100&height=100&format=png" width="80" title="Goobat"> Goobat  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=95169327189070&width=100&height=100&format=png" width="80" title="Heart Dragon"> Heart Dragon  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=102079004265881&width=100&height=100&format=png" width="80" title="Hydra"> Hydra  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=90522996846143&width=100&height=100&format=png" width="80" title="Demon Imp"> Demon Imp  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=131725693935004&width=100&height=100&format=png" width="80" title="Lily"> Lily  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=115411645878494&width=100&height=100&format=png" width="80" title="Lumi"> Lumi  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=80654917210040&width=100&height=100&format=png" width="80" title="NeonCat"> NeonCat  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=70380217066624&width=100&height=100&format=png" width="80" title="Moneybags"> Moneybags  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=117519104104634&width=100&height=100&format=png" width="80" title="Rime"> Rime  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=91774232781121&width=100&height=100&format=png" width="80" title="RoboKid"> RoboKid  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=107931926539430&width=100&height=100&format=png" width="80" title="Robot"> Robot  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=139154206168501&width=100&height=100&format=png" width="80" title="Sand Castle"> Sand Castle  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=110456096154626&width=100&height=100&format=png" width="80" title="Rescue"> Rescue  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=107492569424835&width=100&height=100&format=png" width="80" title="Seagull"> Seagull  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=139616706249560&width=100&height=100&format=png" width="80" title="Shark"> Shark  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=91473182942235&width=100&height=100&format=png" width="80" title="Sherbet"> Sherbet  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=110462999209272&width=100&height=100&format=png" width="80" title="Soccer Ball"> Soccer Ball  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=75151205109746&width=100&height=100&format=png" width="80" title="IX"> IX  
-<img src="https://www.roblox.com/asset-thumbnail/image?assetId=118869064320553&width=100&height=100&format=png" width="80" title="Volcat"> Volcat  
+<img src="images/alien.png" width="80" title="Extraterrestrial"> Extraterrestrial  
+<img src="images/axolotl.png" width="80" title="Axolotl Queen"> Axolotl Queen  
+<img src="images/beach.png" width="80" title="Beach"> Beach  
+<img src="images/bee.png" width="80" title="Bumblebee"> Bumblebee  
+<img src="images/bluecat.png" width="80" title="Azure Flame Kitune"> Azure Flame Kitune  
+<img src="images/bomb.png" width="80" title="Bomb"> Bomb  
+<img src="images/books.png" width="80" title="Pile Of Dictionaries"> Pile Of Dictionaries  
+<img src="images/bunny.png" width="80" title="Bunny"> Bunny  
+<img src="images/catemoji.png" width="80" title="Knitten"> Knitten  
+<img src="images/chip.png" width="80" title="Chip"> Chip  
+<img src="images/clock.png" width="80" title="Clock"> Clock  
+<img src="images/easterfairy.png" width="80" title="Easter Fairy"> Easter Fairy  
+<img src="images/eraser.png" width="80" title="Save"> Save  
+<img src="images/fireworks.png" width="80" title="Fireworks"> Fireworks  
+<img src="images/frosty.png" width="80" title="Frosty"> Frosty  
+<img src="images/glacielle.png" width="80" title="Glacielle"> Glacielle  
+<img src="images/glitch.png" width="80" title="Glitch"> Glitch  
+<img src="images/goobat.png" width="80" title="Goobat"> Goobat  
+<img src="images/heartdragon.png" width="80" title="Heart Dragon"> Heart Dragon  
+<img src="images/hydra.png" width="80" title="Hydra"> Hydra  
+<img src="images/imp.png" width="80" title="Demon Imp"> Demon Imp  
+<img src="images/lily.png" width="80" title="Lily"> Lily  
+<img src="images/lumi.png" width="80" title="Lumi"> Lumi  
+<img src="images/neoncat.png" width="80" title="NeonCat"> NeonCat  
+<img src="images/rich.png" width="80" title="Moneybags"> Moneybags  
+<img src="images/rime.png" width="80" title="Rime"> Rime  
+<img src="images/robokid.png" width="80" title="RoboKid"> RoboKid  
+<img src="images/robot.png" width="80" title="Robot"> Robot  
+<img src="images/sandcastle.png" width="80" title="Sand Castle"> Sand Castle  
+<img src="images/scoob.png" width="80" title="Rescue"> Rescue  
+<img src="images/seagull.png" width="80" title="Seagull"> Seagull  
+<img src="images/shark.png" width="80" title="Shark"> Shark  
+<img src="images/sherbet.png" width="80" title="Sherbet"> Sherbet  
+<img src="images/soccerball.png" width="80" title="Soccer Ball"> Soccer Ball  
+<img src="images/void.png" width="80" title="IX"> IX  
+<img src="images/volcat.png" width="80" title="Volcat"> Volcat  
