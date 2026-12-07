@@ -1,6 +1,6 @@
 # Pets
 
-Every pet in the game, with its in-game name, rarity, direct buy price, ability, and the block it drops from. Images load from Roblox using each pet's asset ID.
+Every pet in the game, with its in-game name, rarity, direct buy price, ability, and the block it drops from.
 
 A pet's **Rarity** is the tag the game gives it. Its **drop rate** is a separate number, set per block (see [Blocks](blocks.md)). The two do not always match. For example Demon Imp is tagged Epic but drops 51 percent of the time in its block.
 
@@ -104,41 +104,4 @@ Alien 82469462967470, Axolotl 70954821585769, Beach 94225260568567, Bee 97580717
 
 ## Image gallery
 
-These load from Roblox's thumbnail service. If an image does not show, the asset ID above still points to it. GitHub sometimes blocks these, in which case open the asset ID link directly on roblox.com.
-
-<img src="images/alien.png" width="80" title="Extraterrestrial"> Extraterrestrial  
-<img src="images/axolotl.png" width="80" title="Axolotl Queen"> Axolotl Queen  
-<img src="images/beach.png" width="80" title="Beach"> Beach  
-<img src="images/bee.png" width="80" title="Bumblebee"> Bumblebee  
-<img src="images/bluecat.png" width="80" title="Azure Flame Kitune"> Azure Flame Kitune  
-<img src="images/bomb.png" width="80" title="Bomb"> Bomb  
-<img src="images/books.png" width="80" title="Pile Of Dictionaries"> Pile Of Dictionaries  
-<img src="images/bunny.png" width="80" title="Bunny"> Bunny  
-<img src="images/catemoji.png" width="80" title="Knitten"> Knitten  
-<img src="images/chip.png" width="80" title="Chip"> Chip  
-<img src="images/clock.png" width="80" title="Clock"> Clock  
-<img src="images/easterfairy.png" width="80" title="Easter Fairy"> Easter Fairy  
-<img src="images/eraser.png" width="80" title="Save"> Save  
-<img src="images/fireworks.png" width="80" title="Fireworks"> Fireworks  
-<img src="images/frosty.png" width="80" title="Frosty"> Frosty  
-<img src="images/glacielle.png" width="80" title="Glacielle"> Glacielle  
-<img src="images/glitch.png" width="80" title="Glitch"> Glitch  
-<img src="images/goobat.png" width="80" title="Goobat"> Goobat  
-<img src="images/heartdragon.png" width="80" title="Heart Dragon"> Heart Dragon  
-<img src="images/hydra.png" width="80" title="Hydra"> Hydra  
-<img src="images/imp.png" width="80" title="Demon Imp"> Demon Imp  
-<img src="images/lily.png" width="80" title="Lily"> Lily  
-<img src="images/lumi.png" width="80" title="Lumi"> Lumi  
-<img src="images/neoncat.png" width="80" title="NeonCat"> NeonCat  
-<img src="images/rich.png" width="80" title="Moneybags"> Moneybags  
-<img src="images/rime.png" width="80" title="Rime"> Rime  
-<img src="images/robokid.png" width="80" title="RoboKid"> RoboKid  
-<img src="images/robot.png" width="80" title="Robot"> Robot  
-<img src="images/sandcastle.png" width="80" title="Sand Castle"> Sand Castle  
-<img src="images/scoob.png" width="80" title="Rescue"> Rescue  
-<img src="images/seagull.png" width="80" title="Seagull"> Seagull  
-<img src="images/shark.png" width="80" title="Shark"> Shark  
-<img src="images/sherbet.png" width="80" title="Sherbet"> Sherbet  
-<img src="images/soccerball.png" width="80" title="Soccer Ball"> Soccer Ball  
-<img src="images/void.png" width="80" title="IX"> IX  
-<img src="images/volcat.png" width="80" title="Volcat"> Volcat  
+<img src="images/alien.png" width="72" title="Extraterrestrial (Alien)"> <img src="images/axolotl.png" width="72" title="Axolotl Queen"> <img src="images/beach.png" width="72" title="Beach"> <img src="images/bee.png" width="72" title="Bumblebee"> <img src="images/bluecat.png" width="72" title="Azure Flame Kitune (BlueCat)"> <img src="images/bomb.png" width="72" title="Bomb"> <img src="images/books.png" width="72" title="Pile Of Dictionaries (Books)"> <img src="images/bunny.png" width="72" title="Bunny"> <img src="images/catemoji.png" width="72" title="Knitten (CatEmoji)"> <img src="images/chip.png" width="72" title="Chip"> <img src="images/clock.png" width="72" title="Clock"> <img src="images/easterfairy.png" width="72" title="Easter Fairy"> <img src="images/eraser.png" width="72" title="Eraser"> <img src="images/fireworks.png" width="72" title="Fireworks"> <img src="images/frosty.png" width="72" title="Frosty"> <img src="images/glacielle.png" width="72" title="Glacielle"> <img src="images/glitch.png" width="72" title="Glitch"> <img src="images/goobat.png" width="72" title="Goobat"> <img src="images/heartdragon.png" width="72" title="Heart Dragon"> <img src="images/hydra.png" width="72" title="Hydra"> <img src="images/imp.png" width="72" title="Demon Imp"> <img src="images/lily.png" width="72" title="Lily"> <img src="images/lumi.png" width="72" title="Lumi"> <img src="images/neoncat.png" width="72" title="NeonCat"> <img src="images/rich.png" width="72" title="Moneybags (Rich)"> <img src="images/rime.png" width="72" title="Rime"> <img src="images/robokid.png" width="72" title="RoboKid"> <img src="images/robot.png" width="72" title="Robot"> <img src="images/sandcastle.png" width="72" title="Sand Castle"> <img src="images/scoob.png" width="72" title="Scoob"> <img src="images/seagull.png" width="72" title="Seagull"> <img src="images/shark.png" width="72" title="Shark"> <img src="images/sherbet.png" width="72" title="Sherbet"> <img src="images/soccerball.png" width="72" title="Soccer Ball"> <img src="images/void.png" width="72" title="IX (Void)"> <img src="images/volcat.png" width="72" title="Volcat"> 
