@@ -32,8 +32,10 @@ Legendary chairs sold for Robux instead of Cash.
 | Chair | Image | Cost | Rarity |
 |-------|-------|------|--------|
 | Arcadia | <img src="images/chairs/arcadia.png" height="90"> | R$ 79 | Legendary |
-| Vip | <img src="images/chairs/vip.png" height="90"> | Robux | Legendary |
-| Angel Force | <img src="images/chairs/angelforce.png" height="90"> | Robux | Legendary |
+| Vip | <img src="images/chairs/vip.png" height="90"> | Comes with VIP | Legendary |
+| Angel Force | <img src="images/chairs/angelforce.png" height="90"> | **Unreleased** | Legendary |
+
+Angel Force has a model in the files but no shop entry, reward slot or product, so there is no way to get it in the current build.
 
 ### Free rewards
 
@@ -47,8 +49,8 @@ Given out for login streaks and playtime, not bought. See [free-rewards.md](free
 | Basket | <img src="images/chairs/basket.png" height="90"> | Rare | Login streak |
 | Green Slime | <img src="images/chairs/greenslime.png" height="90"> | Rare | Playtime reward |
 | Fruity Neko | <img src="images/chairs/fruityneko.png" height="90"> | Rare | Playtime reward |
-| Bean Bag | <img src="images/chairs/beanbag.png" height="90"> | Rare | Unknown source in files |
-| School Chair | <img src="images/chairs/schoolchair.png" height="90"> | Rare | Unknown source in files |
+| Bean Bag | <img src="images/chairs/beanbag.png" height="90"> | Rare | **Unreleased** (model only, no source) |
+| School Chair | <img src="images/chairs/schoolchair.png" height="90"> | Rare | **Unreleased** (model only, no source) |
 
 Note: Glass, Arcadia and Green Slime use glass or neon materials, so their renders look darker here than they do in game, where level lighting makes them glow.
 
