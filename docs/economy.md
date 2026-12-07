@@ -29,15 +29,23 @@ So pets level up both by playing matches and by rolling blocks.
 
 ## Rarities
 
-The game has five rarity levels, in order:
+The game has these rarity levels, in order:
 
 1. Common
-2. Rare
-3. Epic
-4. Legendary
-5. Mythic
+2. Uncommon
+3. Rare
+4. Epic
+5. Legendary
+6. Mythic
 
-Each one has its own color in the game files.
+Each one has its own color in the game files. Note: the main `rarityData` file lists five (Common, Rare, Epic, Legendary, Mythic), but "Uncommon" also appears on chairs, so there are six in practice.
+
+## Auras and boosts
+
+The game has an aura/effect system. Auras are the visual glows, and effects are what they do. The ones in the files:
+
+- **Effects:** Shield (block damage), PetDisabled (enemy pet turned off), Celebration (Fireworks payoff), CashReward, TimeModifier and TimerRate (clock speed), FrostyAura.
+- **Boost multipliers:** CashMult, StreakMult, WinMult, XpMult. These multiply what you earn, and come from potions, VIP, or game passes.
 
 ## Currencies
 

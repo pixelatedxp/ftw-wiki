@@ -8,10 +8,13 @@ Everything here was pulled from the game's own client-side config, read-only. No
 
 - [Pets](docs/pets.md) — every pet, its rarity, price, ability, and which block it comes from
 - [Blocks (eggs)](docs/blocks.md) — each block, its cost, and exact drop rates
+- [Modes](docs/modes.md) — 2/4/6 player matches and unreleased modes
 - [Ranked](docs/ranked.md) — rank thresholds, how much rating you win or lose, placements
+- [Daily quests & AFK](docs/quests.md) — all daily quests and the AFK reward table
+- [Cosmetics](docs/cosmetics.md) — chairs, skins, and titles
 - [Categories](docs/categories.md) — how the game picks words, and the 5 difficulty tiers
 - [Season](docs/season.md) — the season reward track and what a reset does
-- [Economy](docs/economy.md) — XP, cash, pet leveling, AFK, invites, rarities
+- [Economy](docs/economy.md) — XP, cash, pet leveling, AFK, invites, rarities, auras
 
 ## Quick facts
 
