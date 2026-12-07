@@ -33,19 +33,19 @@ Direct price is the number the game stores for buying a pet directly. These look
 | <img src="images/imp.png" width="48"> | Demon Imp | Epic | 2 | Wither | Secret (51%) |
 | <img src="images/lily.png" width="48"> | Lily | Legendary | 49999 | Grow Leaf / Bloom | Rare (0.5%) |
 | <img src="images/lumi.png" width="48"> | Lumi | Legendary | 21250 | Moon Phases / Recover HP | Furry (1%) |
-| <img src="images/neoncat.png" width="48"> | NeonCat | Rare | 1889 | Charge / Skip | Not in a block |
+| <img src="images/neoncat.png" width="48"> | NeonCat | Rare | 1889 | Charge / Skip | **Unreleased** |
 | <img src="images/rich.png" width="48"> | Moneybags (Rich) | Legendary | 19 | Greed (+10% cash) | Not in a block |
 | <img src="images/rime.png" width="48"> | Rime | Epic | 4722 | Shadow / Pressure | Furry (4.5%) |
-| <img src="images/robokid.png" width="48"> | RoboKid | Rare | 1889 | Charge / Skip | Not in a block |
+| <img src="images/robokid.png" width="48"> | RoboKid | Rare | 1889 | Charge / Skip | **Unreleased** |
 | <img src="images/robot.png" width="48"> | Robot | Epic | 3 | Processing (+2s) | Secret (31%) |
 | <img src="images/sandcastle.png" width="48"> | Sand Castle | Legendary | 4722 | Fortify / Sand Defense | Summer (4.5%) |
 | <img src="images/scoob.png" width="48"> | Scoob | Rare | 425 | Rescue (recover 4th strike) | Furry (50%) |
 | <img src="images/seagull.png" width="48"> | Seagull | Epic | 1635 | Seagull / Foul Play | Summer (13%) |
 | <img src="images/shark.png" width="48"> | Shark | Rare | 399 | Blood Frenzy | Rare (50%) |
-| <img src="images/sherbet.png" width="48"> | Sherbet | Rare | 1889 | Charge / Skip | Not in a block |
+| <img src="images/sherbet.png" width="48"> | Sherbet | Rare | 1889 | Charge / Skip | **Unreleased** |
 | <img src="images/soccerball.png" width="48"> | Soccer Ball | Rare | 425 | Score | Summer (50%) |
 | <img src="images/void.png" width="48"> | IX (Void) | Legendary | 20999 | Void (negate ability) | Rare (1%) |
-| <img src="images/volcat.png" width="48"> | Volcat | Rare | 1889 | Charge / Skip | Not in a block |
+| <img src="images/volcat.png" width="48"> | Volcat | Rare | 1889 | Charge / Skip | **Unreleased** |
 
 ## Abilities explained
 
@@ -92,8 +92,8 @@ The strongest effect is disabling the enemy pet, because it turns off whatever t
 
 ## Notes
 
-- Six pets are not sold in any block: Beach, Azure Flame Kitune, NeonCat, Moneybags, RoboKid, Sherbet, and Volcat. They likely come from the shop, limited events, or direct purchase.
-- Charge and Skip appear on four pets (NeonCat, RoboKid, Sherbet, Volcat), which all share the same two abilities, so they are effectively reskins of each other.
+- Three pets are not sold in any block but look finished: Beach, Azure Flame Kitune, and Moneybags. They likely come from the shop, limited events, or direct purchase.
+- **NeonCat, RoboKid, Sherbet and Volcat appear to be unreleased.** All four are identical in the data (same Rare rarity, same 1889 price, same placeholder abilities Charge and Skip), their abilities have no real effect files in the game, and there is no way to obtain them. That is the signature of pets the devs have slotted in but not finished, so expect them in a future update.
 - Pet icons use the asset IDs listed in [data notes](#asset-ids) below.
 
 ## Asset IDs
