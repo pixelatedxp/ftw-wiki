@@ -16,12 +16,12 @@ The drop rates below are the exact numbers from the game files.
 
 | Pet | Drop rate |
 |-----|-----------|
-| Eraser | 50% |
-| Pile Of Dictionaries | 31% |
-| Axolotl Queen | 13% |
-| Goobat | 4.5% |
-| Bumblebee | 1% |
-| Frosty | 0.5% |
+| <img src="images/eraser.png" width="26"> Eraser | 50% |
+| <img src="images/books.png" width="26"> Pile Of Dictionaries | 31% |
+| <img src="images/axolotl.png" width="26"> Axolotl Queen | 13% |
+| <img src="images/goobat.png" width="26"> Goobat | 4.5% |
+| <img src="images/bee.png" width="26"> Bumblebee | 1% |
+| <img src="images/frosty.png" width="26"> Frosty | 0.5% |
 
 ## Rare Block
 
@@ -33,12 +33,12 @@ The drop rates below are the exact numbers from the game files.
 
 | Pet | Drop rate |
 |-----|-----------|
-| Shark | 50% |
-| Bunny | 31% |
-| Hydra | 13% |
-| Heart Dragon | 4.5% |
-| IX (Void) | 1% |
-| Lily | 0.5% |
+| <img src="images/shark.png" width="26"> Shark | 50% |
+| <img src="images/bunny.png" width="26"> Bunny | 31% |
+| <img src="images/hydra.png" width="26"> Hydra | 13% |
+| <img src="images/heartdragon.png" width="26"> Heart Dragon | 4.5% |
+| <img src="images/void.png" width="26"> IX (Void) | 1% |
+| <img src="images/lily.png" width="26"> Lily | 0.5% |
 
 ## Summer Block
 
@@ -50,12 +50,12 @@ The drop rates below are the exact numbers from the game files.
 
 | Pet | Drop rate |
 |-----|-----------|
-| Soccer Ball | 50% |
-| Clock | 31% |
-| Seagull | 13% |
-| Sand Castle | 4.5% |
-| Fireworks | 1% |
-| Bomb | 0.5% |
+| <img src="images/soccerball.png" width="26"> Soccer Ball | 50% |
+| <img src="images/clock.png" width="26"> Clock | 31% |
+| <img src="images/seagull.png" width="26"> Seagull | 13% |
+| <img src="images/sandcastle.png" width="26"> Sand Castle | 4.5% |
+| <img src="images/fireworks.png" width="26"> Fireworks | 1% |
+| <img src="images/bomb.png" width="26"> Bomb | 0.5% |
 
 ## Furry Block
 
@@ -67,12 +67,12 @@ The drop rates below are the exact numbers from the game files.
 
 | Pet | Drop rate |
 |-----|-----------|
-| Scoob | 50% |
-| Knitten | 31% |
-| Chip | 13% |
-| Rime | 4.5% |
-| Lumi | 1% |
-| Easter Fairy | 0.5% |
+| <img src="images/scoob.png" width="26"> Scoob | 50% |
+| <img src="images/catemoji.png" width="26"> Knitten | 31% |
+| <img src="images/chip.png" width="26"> Chip | 13% |
+| <img src="images/rime.png" width="26"> Rime | 4.5% |
+| <img src="images/lumi.png" width="26"> Lumi | 1% |
+| <img src="images/easterfairy.png" width="26"> Easter Fairy | 0.5% |
 
 ## Secret Block
 
@@ -85,11 +85,11 @@ The drop rates below are the exact numbers from the game files.
 
 | Pet | Drop rate |
 |-----|-----------|
-| Demon Imp | 51% |
-| Robot | 31% |
-| Extraterrestrial (Alien) | 13% |
-| Glacielle | 4% |
-| Glitch | 1% |
+| <img src="images/imp.png" width="26"> Demon Imp | 51% |
+| <img src="images/robot.png" width="26"> Robot | 31% |
+| <img src="images/alien.png" width="26"> Extraterrestrial (Alien) | 13% |
+| <img src="images/glacielle.png" width="26"> Glacielle | 4% |
+| <img src="images/glitch.png" width="26"> Glitch | 1% |
 
 ## How to read the rates
 

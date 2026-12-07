@@ -2,13 +2,13 @@
 
 Numbers that run the game economy, from the `configuration`, `rarityData` and related files.
 
-## Player XP and levels
+## <img src="images/stats/stats.png" width="30"> Player XP and levels
 
 - XP per win: 600
 - Max level XP: 534,000
 - Level XP growth: 0.75 (each level needs more XP than the last)
 
-## Pet XP
+## <img src="images/currency/pet.png" width="30"> Pet XP
 
 - Pet XP per match: 600
 - Pet XP per roll: 400
@@ -17,12 +17,12 @@ Numbers that run the game economy, from the `configuration`, `rarityData` and re
 
 So pets level up both by playing matches and by rolling blocks.
 
-## AFK
+## <img src="images/stats/time.png" width="30"> AFK
 
 - Reward timer: 120 seconds
 - AFK threshold: 900 seconds
 
-## Invites
+## <img src="images/stats/head.png" width="30"> Invites
 
 - Reward per invited friend: 50
 - Invite popup interval: 480 seconds
@@ -43,19 +43,23 @@ Each one has its own color in the game files.
 
 The game uses a few currencies:
 
-- **Cash**: the main currency, used to open most blocks.
-- **Special Key**: used for the Secret Block, bought with Robux.
-- **Coin** and others appear in the icon data.
+- <img src="images/currency/cash.png" width="24"> **Cash**: the main currency, used to open most blocks.
+- <img src="images/currency/specialkey.png" width="24"> **Special Key**: used for the Secret Block, bought with Robux.
+- <img src="images/currency/coin.png" width="24"> **Coin** and others appear in the icon data.
 
-## Paid items
+## <img src="images/currency/vip.png" width="30"> Paid items
 
 There are developer products (direct Robux purchases) for boosts, revives, streaks, cash, chairs, a battle pass, and a steal product. There is also a VIP subscription. The exact Robux prices are set on the Roblox store page, not in these files, so they are not listed here.
+
+<img src="images/currency/potion.png" width="40" title="Potion"> <img src="images/currency/chair.png" width="40" title="Chair"> <img src="images/currency/frozentime.png" width="40" title="Frozen Time"> <img src="images/currency/vip.png" width="40" title="VIP">
 
 ## A note on the build
 
 The game's config is marked `DataVersion = "TEST_13"` and `TEST_MODE = "NORMAL"`, which suggests this data came from a test or beta build of the game. Some numbers may differ from the live version.
 
-## Icons
+## All icons
+
+Every icon pulled from the game, for reference.
 
 Currency and items:
 
